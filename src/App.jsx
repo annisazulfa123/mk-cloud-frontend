@@ -1,5 +1,12 @@
-import axios from "axios";
+import MainLayout from "./layouts/MainLayout";
+import Dashboard from "./pages/Dashboard";
 
-export default axios.create({
-  baseURL: "https://mk-cloud-production.up.railway.app",
-});
+function App() {
+  return (
+    <MainLayout>
+      <Dashboard />
+    </MainLayout>
+  );
+}
+
+export default App;
